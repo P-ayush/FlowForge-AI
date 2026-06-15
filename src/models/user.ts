@@ -5,7 +5,7 @@ class User extends Model {
     declare id: string;
     declare name: string;
     declare email: string;
-    declare password: string;
+    declare passwordHash: string;
     declare isVerified: boolean;
 }
 
@@ -25,7 +25,7 @@ User.init(
             allowNull: false,
             unique: true,
         },
-        password: {
+        passwordHash: {
             type: DataTypes.STRING,
             allowNull: false,
         },
